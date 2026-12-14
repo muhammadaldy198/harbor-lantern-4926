@@ -3,7 +3,7 @@ import os
 
 def test_entry():
     output_file = "/output/entry.txt"
-    expected_line = "I kept opening the document to feel responsible and closing it to protect my peace."
+    expected_line = "I kept opening the document for three days to feel responsible and closing it to protect my peace."
     
     # File exists
     assert os.path.exists(output_file), f"Output file {output_file} does not exist"
